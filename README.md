@@ -1,4 +1,2 @@
-# CyberWhisper OSINT Lab
-Some normal text…
+FLAG{GITHUB_OSINT_LV3}
 
-<!-- FLAG{GITHUB_README_2025} -->
